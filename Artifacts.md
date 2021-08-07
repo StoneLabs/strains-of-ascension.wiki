@@ -17,8 +17,39 @@
 | Rabbit Foot | 🟩 |
 | Shield of the Whites | 🟧 |
 
-| 🟩 = Basic Loot Artifact | 🟧 = Full Loot artifact |
+| 🟩 = Basic Loot Artifact | 🟧 = Full Loot Artifact |
 | --- |  --- |
+
+### The following table gives an overview of all lore artifacts:
+
+| Chapter | |
+| --- | :---: | 
+| Abyss Delvers Guidebook - Ch.1 - Introduction | 🟦 |
+| Abyss Delvers Guidebook - Ch.6 - Layers of the Abyss | 🟦 |
+| Abyss Delvers Guidebook - Ch.7 - Layer 1 | 🟦 |
+| Abyss Delvers Guidebook - Ch.8 - Layer 2 | 🟦 |
+| Abyss Delvers Guidebook - Ch.9 - Layer 3 | 🟦 |
+| Abyss Delvers Guidebook - Ch.10 - Layer 4 | 🟦 |
+| Abyss Delvers Guidebook - Ch.11 - Layer 5 | 🟦 |
+| Abyss Delvers Guidebook - Ch.12 - Layer 6 | 🟦 |
+| Abyss Delvers Guidebook - Ch.13 - Layer 7 | 🟦 |
+| Abyss Delvers Guidebook - Ch.14 - Layer 8 | 🟦 |
+| Abyss Delvers Guidebook - Ch.15 - Layer 9 | 🟦 |
+| Abyss Delvers Guidebook - Ch.19 - The Nether Portal | 🟦 |
+| Abyss Delvers Guidebook - Ch.26 - Spawner | 🟦 |
+| Abyss Delvers Guidebook - Ch.33 - Artifacts | 🟦 |
+| Abyss Delvers Guidebook - Ch.34 - Nether lead | 🟦 |
+| Abyss Delvers Guidebook - Ch.35 - Poison Talisman | 🟦 |
+| Abyss Delvers Guidebook - Ch.36 - Gravity Talisman | 🟦 |
+| Abyss Delvers Guidebook - Ch.38 - Shield of the Whites | 🟦 |
+| Abyss Delvers Guidebook - Ch.39 - Prism of Sloth | 🟦 |
+| Abyss Delvers Guidebook - Ch.40 - Wither Talisman | 🟦 |
+| Abyss Delvers Guidebook - Ch.41 - Strain Meter | 🟦 |
+| Abyss Delvers Guidebook - Ch.44 - Spell of Collection | 🟦 |
+
+| 🟦 = Lore loot Artifacts |
+| --- |
+
 
 ### The following table gives an overview of loot Tables:
 | Loot Table| 🟩 Probability | 🟧 Probability | 🟦 Probability |
