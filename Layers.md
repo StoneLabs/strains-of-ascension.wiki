@@ -4,7 +4,7 @@
 | --- |
 ***
 
-| Layer | Starting Height<sup>1</sup> | Δ Height | Mining Fatique | Weakness | Hunger | Slowness | Blindness<sup>6</sup> | Poison<sup>5</sup> | Wither | Insanity |
+| Layer | Starting Height<sup>1</sup> | Δ | Mining Fatique | Weakness | Hunger | Slowness | Blindness<sup>6</sup> | Poison<sup>5</sup> | Wither | Insanity |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 0 | *   |
 | 1 | 40  |    | 1 |
