@@ -4,6 +4,8 @@
 | --- |
 ***
 
+# /artifacts
+
 The artifacts command can be used for debugging and to cheat artifacts. The subcommands are the following:
 
 | Command | Possible Targets | Description |
