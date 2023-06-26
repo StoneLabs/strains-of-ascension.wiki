@@ -83,7 +83,7 @@
 ### Artifacts in detail
 
 #### Strain meter
-Will reduce the effective player height by `1 * artifact level` for a maximum of 6 blocks reduction.
+Will reduce the effective player depth by `1 * artifact level` for a maximum of 6 blocks reduction.
 
 #### Prism of Sloth
 Will reduce the multiplier of the night vision duration decrease by `1 * artifact level`. The following table gives an overview of effect night vision durations:
